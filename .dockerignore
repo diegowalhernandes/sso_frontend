@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.env.local
+.env
+.git
+.gitignore
+README.md
+.vscode
+*.log
+coverage
+.nyc_output
+.DS_Store
