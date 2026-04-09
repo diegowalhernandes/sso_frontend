@@ -25,12 +25,8 @@ export default function DashboardPage() {
 
     (async () => {
       try {
-        const response = await api.get('/users');
-        if (Array.isArray(response.data) && response.data.length > 0) {
-          setUser(response.data[0]);
-        } else {
-          setError('Dados de usuário não encontrados.');
-        }
+        const response = await api.get('/users/me');
+        setUser(response.data);
       } catch (err: any) {
         console.error(err);
         setError('Erro ao carregar dados do usuário.');
